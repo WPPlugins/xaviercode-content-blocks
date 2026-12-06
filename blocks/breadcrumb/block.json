@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "xaviercode/breadcrumb",
+	"title": "Breadcrumb Trail",
+	"category": "design",
+	"icon": "arrow-right-alt2",
+	"description": "Shows where this page sits on the site (Home › section › page), with markup search engines and AI assistants understand.",
+	"keywords": [ "breadcrumb", "breadcrumbs", "navigation", "trail", "path" ],
+	"textdomain": "xaviercode-content-blocks",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"source": {
+			"type": "string",
+			"enum": [ "auto", "custom" ],
+			"default": "auto"
+		},
+		"items": {
+			"type": "array",
+			"default": []
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "xaviercode-content-blocks-editor",
+	"editorStyle": "xaviercode-content-blocks-editor",
+	"style": "xaviercode-content-blocks"
+}

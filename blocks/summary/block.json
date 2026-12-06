@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "xaviercode/summary",
+	"title": "Short Summary",
+	"category": "text",
+	"icon": "text-page",
+	"description": "One paragraph of 40 to 80 words that answers the page's main question. Search engines and AI assistants often quote a passage like this.",
+	"keywords": [ "summary", "tldr", "excerpt", "answer", "ai" ],
+	"textdomain": "xaviercode-content-blocks",
+	"attributes": {
+		"text": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"example": {
+		"attributes": {
+			"text": "A comparison table lays out options side by side, one row per feature, so a reader can see the differences at a glance. Each row starts with what is being compared, and each column is one option. Keep the cells short: a number, a yes or no, or a few words."
+		}
+	},
+	"editorScript": "xaviercode-content-blocks-editor",
+	"editorStyle": "xaviercode-content-blocks-editor",
+	"style": "xaviercode-content-blocks"
+}

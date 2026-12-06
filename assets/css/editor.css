@@ -1,0 +1,95 @@
+/* Xaviercode AI-Friendly Content Blocks: editor-only styles. */
+
+.xaviercode-summary .xaviercode-summary__input {
+	display: block;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	line-height: inherit;
+	resize: none;
+	box-shadow: none;
+}
+.xaviercode-summary .xaviercode-summary__meter {
+	margin: 0.6em 0 0;
+	font-size: 12px;
+	opacity: 0.75;
+}
+.xaviercode-summary .xaviercode-summary__meter.is-warning {
+	color: #b26200;
+	opacity: 1;
+}
+
+.xaviercode-comparison-editor .xaviercode-comparison-editor__scroll {
+	overflow-x: auto;
+	margin: 12px 0;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__grid {
+	width: 100%;
+	border-collapse: collapse;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__grid th,
+.xaviercode-comparison-editor .xaviercode-comparison-editor__grid td {
+	padding: 4px;
+	border: 1px solid rgba(127, 127, 127, 0.35);
+	vertical-align: top;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__grid thead th {
+	background: rgba(127, 127, 127, 0.12);
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__grid th {
+	white-space: nowrap;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__input {
+	display: inline-block;
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 6em;
+	vertical-align: top;
+	resize: none;
+	overflow: hidden;
+	box-shadow: none;
+	line-height: 1.4;
+	padding: 4px 6px;
+	border: 1px solid transparent;
+	border-radius: 2px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__grid th .xaviercode-comparison-editor__input {
+	width: calc(100% - 36px);
+	font-weight: 600;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__input:focus {
+	border-color: var(--wp-admin-theme-color, #3858e9);
+	outline: none;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__tools {
+	width: 40px;
+	border: 0;
+	background: transparent;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.xaviercode-comparison-editor .xaviercode-comparison-editor__help {
+	margin: 8px 0 0;
+	font-size: 12px;
+	opacity: 0.75;
+}
+
+.xaviercode-breadcrumb-editor__item {
+	display: grid;
+	gap: 8px;
+	margin-bottom: 16px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #e0e0e0;
+}
+.xaviercode-breadcrumb-editor__item .components-button.is-link {
+	justify-self: start;
+}

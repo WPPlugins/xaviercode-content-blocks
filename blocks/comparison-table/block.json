@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "xaviercode/comparison-table",
+	"title": "Comparison Table",
+	"category": "text",
+	"icon": "editor-table",
+	"description": "Options side by side, one row per feature, with proper headings so readers and AI assistants know which value belongs to what.",
+	"keywords": [ "compare", "comparison", "table", "versus", "features" ],
+	"textdomain": "xaviercode-content-blocks",
+	"attributes": {
+		"caption": {
+			"type": "string",
+			"default": ""
+		},
+		"headers": {
+			"type": "array",
+			"default": [ "", "", "" ]
+		},
+		"rows": {
+			"type": "array",
+			"default": [ [ "", "", "" ], [ "", "", "" ] ]
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"example": {
+		"attributes": {
+			"caption": "Plans compared",
+			"headers": [ "Feature", "Basic", "Pro" ],
+			"rows": [ [ "Storage", "10 GB", "100 GB" ], [ "Support", "Email", "Phone and email" ] ]
+		}
+	},
+	"editorScript": "xaviercode-content-blocks-editor",
+	"editorStyle": "xaviercode-content-blocks-editor",
+	"style": "xaviercode-content-blocks"
+}

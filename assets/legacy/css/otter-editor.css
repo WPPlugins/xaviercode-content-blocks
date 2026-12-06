@@ -1,0 +1,54 @@
+/*
+ * Otter blocks in the block editor only: show what Otter's front-end scripts reveal on the page (tab panels, popup and
+ * modal content, the back of flip cards, closed accordion items), so every part can be edited. Not loaded on pages.
+ */
+.editor-styles-wrapper .wp-block-themeisle-blocks-tabs .wp-block-themeisle-blocks-tabs-item .wp-block-themeisle-blocks-tabs-item__header {
+	display: block !important;
+	font-weight: 600;
+	padding: 8px 12px;
+	border-bottom: 1px dashed currentColor;
+}
+.editor-styles-wrapper .wp-block-themeisle-blocks-tabs .wp-block-themeisle-blocks-tabs-item .wp-block-themeisle-blocks-tabs-item__content {
+	display: block !important;
+}
+.editor-styles-wrapper :is(.wp-block-themeisle-blocks-modal, .wp-block-themeisle-blocks-popup) {
+	display: block !important;
+	outline: 1px dashed #8c8f94;
+	padding: 8px;
+}
+.editor-styles-wrapper :is(.wp-block-themeisle-blocks-modal, .wp-block-themeisle-blocks-popup) .otter-popup__modal_wrap {
+	position: static !important;
+	display: block !important;
+	z-index: auto !important;
+	animation: none !important;
+}
+.editor-styles-wrapper :is(.wp-block-themeisle-blocks-modal, .wp-block-themeisle-blocks-popup) .otter-popup__modal_wrap_overlay {
+	display: none !important;
+}
+.editor-styles-wrapper :is(.wp-block-themeisle-blocks-modal, .wp-block-themeisle-blocks-popup) .otter-popup__modal_content {
+	position: relative !important;
+	margin: 0 auto;
+}
+.editor-styles-wrapper .wp-block-themeisle-blocks-flip .o-flip-inner {
+	transform: none !important;
+	height: auto !important;
+	display: block !important;
+}
+.editor-styles-wrapper .wp-block-themeisle-blocks-flip :is(.o-flip-front, .o-flip-back) {
+	position: relative !important;
+	transform: none !important;
+	backface-visibility: visible !important;
+	-webkit-backface-visibility: visible !important;
+	min-height: 60px;
+}
+.editor-styles-wrapper .wp-block-themeisle-blocks-flip .o-flip-back {
+	margin-top: 8px;
+	outline: 1px dashed currentColor;
+}
+.editor-styles-wrapper .wp-block-themeisle-blocks-progress-bar .wp-block-themeisle-blocks-progress-bar__area__bar,
+.editor-styles-wrapper .wp-block-themeisle-blocks-progress-bar .wp-block-themeisle-blocks-progress-bar__progress__append {
+	opacity: 1 !important;
+}
+.editor-styles-wrapper .xaviercode-otter-inline:focus {
+	outline: 1px dashed #3858e9;
+}

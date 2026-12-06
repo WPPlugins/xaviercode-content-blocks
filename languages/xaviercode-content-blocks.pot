@@ -1,0 +1,1242 @@
+# Copyright (C) 2026 xaviercode
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Xaviercode AI-Friendly Content Blocks 0.6.9\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/xaviercode-content-blocks\n"
+"Last-Translator: xaviercode\n"
+"Language-Team: xaviercode\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-05T02:33:59-05:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: xaviercode-content-blocks\n"
+
+#. Plugin Name of the plugin
+#: xaviercode-content-blocks.php
+msgid "Xaviercode AI-Friendly Content Blocks"
+msgstr ""
+
+#. Description of the plugin
+#: xaviercode-content-blocks.php
+msgid "Editor blocks that make a page easy for people, search engines and AI assistants to read: a short summary, a comparison table and a breadcrumb trail, each also a shortcode. Also keeps pages made with Otter Blocks' layout blocks showing after Otter is switched off."
+msgstr ""
+
+#. Author of the plugin
+#: xaviercode-content-blocks.php
+msgid "xaviercode"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:30
+msgid "Home"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:47
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:119
+msgid "Current page"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:128
+msgid "Latest posts"
+msgstr ""
+
+#. translators: %s: what the visitor searched for
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:138
+#, php-format
+msgid "Search results for \"%s\""
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:140
+msgid "Page not found"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:184
+msgid "Breadcrumb"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-breadcrumb.php:208
+msgid "Add at least one link to the breadcrumb trail."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-conditions.php:345
+msgid "User meta names (of the logged-in visitor)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-conditions.php:346
+msgid "Post meta names (custom fields of the page)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-conditions.php:347
+msgid "Cookie names"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:201
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:677
+msgid "Otter blocks"
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:224
+#, php-format
+msgid "Otter is active again, but %d page or block still uses the Xaviercode copies of its layouts, which Otter does not style. Restore them to Otter's blocks:"
+msgid_plural "Otter is active again, but %d pages or blocks still use the Xaviercode copies of its layouts, which Otter does not style. Restore them to Otter's blocks:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of pages
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:224
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:689
+msgid "Restore all"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:636
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:645
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:656
+msgid "Otter layouts"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:662
+msgid "Pages built with the Otter Blocks plugin keep their look without Otter: this plugin loads the same styles, the same per-page CSS and the same icons. To edit those pages in the block editor, convert their Otter blocks to Xaviercode blocks. The HTML visitors get stays exactly the same. Each page is checked before it is saved, and you can restore it."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:664
+msgid "Otter is active, so it still draws these pages. Switch it off before converting."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:670
+msgid "Page or block"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:670
+msgid "Type"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:670
+msgid "State"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:677
+msgid "Converted"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:680
+msgid "Convert"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:683
+msgid "Restore"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:689
+msgid "Check all (changes nothing)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:689
+msgid "Convert all"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:696
+msgid "Settings"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:699
+msgid "Otter layout styles"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:700
+#: includes/class-xaviercode-content-blocks-reading.php:77
+msgid "Off"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:700
+msgid "Automatic (when Otter content exists and Otter is off)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:700
+msgid "On"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:703
+msgid "Also load the Font Awesome icons on pages whose HTML blocks use Font Awesome classes (fa-…)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:704
+msgid "Apply the visibility conditions set on blocks (who, when and on which screens a block shows)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:705
+msgid "Conditions on user meta, post meta and cookies read only the names listed here, one per line (none by default; a condition on any other name is never met). Everybody who can edit a page can show or hide a block by these values, so list only names whose values are not private. Protected names (starting with _), WordPress's own names and cookies, and names holding key, pass, token, secret, session, auth, login, nonce or hash are never read."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:709
+msgid "Button defaults"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:709
+msgid "Used by every Otter button that has no colour of its own. Colours may be theme variables such as var(--nv-primary-accent)."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:721
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:757
+msgid "Button text colour"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:758
+msgid "Button background"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:759
+msgid "Button border colour"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:760
+msgid "Button text colour on hover"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:761
+msgid "Button background on hover"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:762
+msgid "Button border colour on hover"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:763
+msgid "Button border width (px)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:764
+msgid "Button border radius (px)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:767
+msgid "Button font size (px)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:768
+msgid "Button font family"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:769
+msgid "Button font weight"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:770
+msgid "Button font style (normal, italic)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:771
+msgid "Button letter case"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:772
+msgid "Button line height"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:773
+msgid "Button padding top and bottom (px)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:774
+msgid "Button padding left and right (px)"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:787
+msgid "not found"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:788
+msgid "nothing to convert"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:789
+msgid "left as it is: the page would have changed"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:790
+msgid "left as it is: not every Otter block could be converted"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:791
+msgid "ready to convert"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:792
+msgid "put back: the saved page differed"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:793
+msgid "converted"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:794
+msgid "restored as it was before the conversion"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:795
+msgid "restored with the edits made since the conversion"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:796
+msgid "restored as it was before the conversion. The edits made since could not be carried back and are the latest revision"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:797
+msgid "left as it is: it could not be turned into Otter blocks exactly"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:844
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:865
+msgid "Settings saved."
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:868
+#, php-format
+msgid "%d restored to Otter's blocks."
+msgstr ""
+
+#. translators: %s: list of page numbers
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:873
+#, php-format
+msgid "These keep the edits made since the conversion: %s."
+msgstr ""
+
+#. translators: %s: list of page numbers
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:877
+#, php-format
+msgid "These were edited since the conversion but could not be given back with the edits. They show the version from before the conversion, and the edited version is their latest revision: %s."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:880
+msgid "Otter is active: nothing was converted."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:886
+msgid "restored"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:886
+msgid "nothing to restore"
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-xaviercode-content-blocks-legacy-convert.php:896
+#, php-format
+msgid "%d page you may not edit was left as it is."
+msgid_plural "%d pages you may not edit were left as they are."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-xaviercode-content-blocks-legacy-css.php:373
+msgid "Not an Otter layout block."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:31
+msgid "Larger text"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:32
+msgid "Higher contrast"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:33
+msgid "Underline links"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:34
+msgid "Pause animations"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:35
+msgid "Readable font"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:71
+#: includes/class-xaviercode-content-blocks-reading.php:81
+msgid "Reading options for visitors"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:78
+msgid "A \"Reading options\" button in the corner of every page"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:79
+msgid "Only where I place [xaviercode_reading_options]"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:85
+msgid "A small panel that helps visitors read the page: larger text, higher contrast, underlined links, paused animations and a plainer font. Each visitor's choices stay in their own browser. No cookie is set and no outside script is loaded. It does not change how the page works with a screen reader or a keyboard, so keep writing your pages with clear headings, link words and picture descriptions."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:168
+#: includes/class-xaviercode-content-blocks-reading.php:170
+msgid "Reading options"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:171
+msgid "These help you read this page. Your choices stay in this browser."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:175
+msgid "Reset"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-reading.php:175
+msgid "Close"
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-table.php:37
+msgid "Give the comparison table at least one column heading."
+msgstr ""
+
+#. translators: 1: row number, 2: number of cells in that row, 3: number of column headings
+#: includes/class-xaviercode-content-blocks-table.php:49
+#, php-format
+msgid "Row %1$d of the comparison table has %2$d cells but there are only %3$d column headings. Add a heading or remove the extra cells."
+msgstr ""
+
+#: includes/class-xaviercode-content-blocks-table.php:156
+msgid "The comparison table could not be read: its JSON is not valid."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:29
+msgid "Section (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:30
+msgid "Column (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:31
+msgid "Heading (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:32
+msgid "Buttons (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:33
+msgid "Button (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:34
+msgid "Icon (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:327
+msgid "(tablet)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:328
+msgid "(mobile)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:332
+msgid "Background type"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:333
+msgid "Background colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:334
+msgid "Background image"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:335
+msgid "Background attachment"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:336
+msgid "Background repeat"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:337
+msgid "Background size"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:338
+msgid "Background focal point (x, y from 0 to 1)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:339
+msgid "Background gradient (CSS)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:342
+msgid "Border width"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:343
+#: assets/legacy/js/legacy-blocks.js:447
+#: assets/legacy/js/legacy-blocks.js:471
+msgid "Border colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:344
+msgid "Border radius"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:347
+msgid "Box shadow"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:348
+#: assets/legacy/js/legacy-blocks.js:455
+msgid "Shadow colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:349
+msgid "Shadow opacity (0-100)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:350
+msgid "Shadow blur"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:351
+msgid "Shadow spread"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:352
+msgid "Shadow horizontal"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:353
+msgid "Shadow vertical"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:358
+msgid "Layout"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:359
+msgid "Columns"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:360
+msgid "Layout (desktop)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:361
+msgid "Layout (tablet)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:362
+msgid "Layout (mobile)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:363
+msgid "Column gap"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:364
+#: assets/legacy/js/legacy-blocks.js:397
+msgid "Vertical alignment"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:365
+msgid "Reverse the column order on tablets (stacked layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:366
+msgid "Reverse the column order on phones (stacked layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:367
+msgid "Maximum content width (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:368
+msgid "Horizontal alignment"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:369
+msgid "Height"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:369
+msgid "Default"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:369
+msgid "Fit to screen"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:369
+msgid "Custom (minimum height below)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:370
+msgid "Minimum height (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:371
+msgid "Hide on devices"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:372
+msgid "Hide on desktops"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:373
+msgid "Hide on tablets"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:374
+msgid "Hide on phones"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:376
+#: assets/legacy/js/legacy-blocks.js:399
+#: assets/legacy/js/legacy-blocks.js:419
+msgid "Spacing"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:376
+#: assets/legacy/js/legacy-blocks.js:399
+msgid "Padding"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:376
+#: assets/legacy/js/legacy-blocks.js:399
+msgid "Margin"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:377
+#: assets/legacy/js/legacy-blocks.js:400
+#: assets/legacy/js/legacy-blocks.js:446
+#: assets/legacy/js/legacy-blocks.js:470
+msgid "Background"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:378
+msgid "Background overlay"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:379
+msgid "Overlay type"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:380
+msgid "Overlay colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:381
+msgid "Overlay opacity (0-100)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:382
+msgid "Overlay image"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:383
+msgid "Overlay focal point"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:384
+msgid "Overlay gradient (CSS)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:385
+msgid "Overlay blend mode"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:387
+#: assets/legacy/js/legacy-blocks.js:401
+#: assets/legacy/js/legacy-blocks.js:452
+msgid "Border and shadow"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:388
+msgid "Shape dividers"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:388
+msgid "Top divider width (%)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:389
+msgid "Top divider height (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:390
+msgid "Bottom divider width (%)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:391
+msgid "Bottom divider height (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:392
+msgid "Top divider colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:392
+msgid "Bottom divider colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:395
+msgid "Column"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:396
+msgid "Width (%)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:404
+#: assets/legacy/js/legacy-blocks.js:951
+msgid "Heading"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:405
+msgid "Level"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:406
+#: assets/legacy/js/legacy-blocks.js:426
+#: assets/legacy/js/legacy-blocks.js:463
+msgid "Alignment"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:407
+#: assets/legacy/js/legacy-blocks.js:924
+msgid "Text"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:408
+#: assets/legacy/js/legacy-blocks.js:445
+msgid "Text colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:409
+msgid "Highlight colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:410
+msgid "Highlight background"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:411
+#: assets/legacy/js/legacy-blocks.js:431
+msgid "Font family"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:412
+#: assets/legacy/js/legacy-blocks.js:432
+msgid "Font weight"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:413
+#: assets/legacy/js/legacy-blocks.js:433
+msgid "Font style"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:414
+#: assets/legacy/js/legacy-blocks.js:434
+msgid "Letter case"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:415
+msgid "Letter spacing"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:416
+msgid "Font size"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:417
+#: assets/legacy/js/legacy-blocks.js:435
+msgid "Line height"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:420
+msgid "Margin top (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:421
+msgid "Margin bottom (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:425
+msgid "Buttons"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:427
+msgid "Space between buttons (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:428
+msgid "Padding top and bottom (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:429
+msgid "Padding left and right (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:430
+msgid "Font size (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:439
+#: assets/legacy/js/legacy-blocks.js:955
+msgid "Button"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:440
+#: assets/legacy/js/legacy-blocks.js:460
+msgid "Icon"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:441
+#: assets/legacy/js/legacy-blocks.js:461
+msgid "Icon set (fab, fas, far)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:442
+msgid "Icon name (e.g. facebook-f)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:444
+msgid "Colours"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:448
+msgid "Text colour on hover"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:449
+#: assets/legacy/js/legacy-blocks.js:473
+msgid "Background on hover"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:450
+#: assets/legacy/js/legacy-blocks.js:474
+msgid "Border colour on hover"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:453
+#: assets/legacy/js/legacy-blocks.js:475
+msgid "Border width (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:454
+msgid "Border radius (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:456
+msgid "Shadow colour on hover"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:462
+msgid "Icon name (e.g. app-store)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:464
+msgid "Size (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:465
+msgid "Padding (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:466
+msgid "Margin (px)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:468
+msgid "Colours and border"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:469
+msgid "Icon colour"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:472
+msgid "Icon colour on hover"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:476
+msgid "Border radius (%)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:558
+msgid "A colour (#ffffff) or a theme colour variable, e.g. var(--nv-primary-accent)."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:593
+msgid "Choose image"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:604
+msgid "Logged-in visitors"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:605
+msgid "Logged-out visitors"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:606
+msgid "User roles"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:607
+msgid "Post author"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:608
+msgid "Post type"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:609
+msgid "Post category"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:610
+msgid "Post tag"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:611
+msgid "Post meta"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:612
+msgid "Logged-in user meta"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:613
+msgid "Screen size (hide on)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:614
+msgid "Date range"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:615
+msgid "Days of the week"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:616
+msgid "Time of day"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:617
+msgid "Address parameters"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:618
+msgid "Cookie"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:620
+msgid "is true"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:620
+msgid "is false"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:620
+msgid "is empty"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:620
+msgid "is equal to"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:620
+msgid "contains"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:626
+msgid "Separate with commas."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:629
+msgid "Show when this is met (off: hide when met)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:632
+msgid "Roles (e.g. administrator, editor)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:633
+msgid "Author user names"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:634
+msgid "Post types (e.g. post, page)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:635
+msgid "Category slugs (all must match)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:636
+msgid "Tag slugs"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:639
+#: assets/legacy/js/legacy-blocks.js:641
+msgid "Only names an administrator lists on Tools > Otter layouts are read. Any other name is never met."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:639
+msgid "Meta key"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:639
+#: assets/legacy/js/legacy-blocks.js:641
+msgid "Compare"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:639
+#: assets/legacy/js/legacy-blocks.js:641
+msgid "Value"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:641
+msgid "Cookie name"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:643
+msgid "One per line: name or name=value"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:643
+msgid "Match"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:643
+msgid "any of them"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:643
+msgid "all of them"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:645
+msgid "From (YYYY-MM-DD HH:MM, this website's time)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:645
+msgid "To"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:647
+msgid "From (HH:MM)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:647
+msgid "To (HH:MM)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:668
+msgid "Kept as Otter saved it. Checked by the website when it can (see the plugin's notes)."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:676
+msgid "Visibility conditions"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:677
+msgid "The block shows when every condition of at least one group is met."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:680
+msgid "Group"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:685
+msgid "Condition"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:687
+msgid "Remove condition"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:690
+msgid "Add condition (and)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:693
+msgid "Add group (or)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:748
+msgid "Id on the page (its CSS rules start with #id):"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:815
+msgid "Advanced"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:817
+msgid "Additional CSS class(es)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:864
+msgid "Layout HTML"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:866
+msgid "Opening HTML (advanced)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:867
+msgid "Classes and the id here decide the layout. Keep the tags balanced with the closing HTML."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:872
+msgid "Closing HTML (advanced)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:908
+#: assets/legacy/js/legacy-blocks.js:913
+msgid "Link"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:909
+msgid "Open in a new tab"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:921
+msgid "Remove link"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:927
+msgid "Icon classes (Font Awesome, e.g. fab fa-facebook-f)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:929
+msgid "HTML (advanced)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:1015
+msgid "column section (Otter layout)"
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:1065
+msgid "This page uses Otter layouts. Convert them to Xaviercode blocks to edit them here. The page stays exactly the same for visitors."
+msgstr ""
+
+#: assets/legacy/js/legacy-blocks.js:1068
+msgid "Convert this page"
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block title"
+msgid "Breadcrumb Trail"
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block description"
+msgid "Shows where this page sits on the site (Home › section › page), with markup search engines and AI assistants understand."
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block keyword"
+msgid "breadcrumb"
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block keyword"
+msgid "breadcrumbs"
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block keyword"
+msgid "trail"
+msgstr ""
+
+#: blocks/breadcrumb/block.json
+msgctxt "block keyword"
+msgid "path"
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block title"
+msgid "Comparison Table"
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block description"
+msgid "Options side by side, one row per feature, with proper headings so readers and AI assistants know which value belongs to what."
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block keyword"
+msgid "comparison"
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block keyword"
+msgid "versus"
+msgstr ""
+
+#: blocks/comparison-table/block.json
+msgctxt "block keyword"
+msgid "features"
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block title"
+msgid "Short Summary"
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block description"
+msgid "One paragraph of 40 to 80 words that answers the page's main question. Search engines and AI assistants often quote a passage like this."
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block keyword"
+msgid "summary"
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block keyword"
+msgid "tldr"
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block keyword"
+msgid "excerpt"
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block keyword"
+msgid "answer"
+msgstr ""
+
+#: blocks/summary/block.json
+msgctxt "block keyword"
+msgid "ai"
+msgstr ""
